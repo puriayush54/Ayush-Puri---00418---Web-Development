@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ayush Puri - Portfolio</title>
+  <!-- Practical 5: Portfolio website -->
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: Arial, sans-serif; background: #ADD8E6; color: #16232b; }
+    header { text-align: center; padding: 30px 15px 10px; }
+    header img { width: 150px; height: 150px; object-fit: cover; border-radius: 50%; border: 5px solid #fff; }
+    nav a { margin: 0 8px; color: #16232b; font-weight: bold; }
+    section { max-width: 700px; margin: 20px auto; padding: 20px 25px; background: #fff; border-radius: 10px; }
+    footer { text-align: center; padding: 15px; }
+    @media (max-width: 740px) { section { margin: 15px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="photo.jpg" alt="Photograph of Ayush Puri">
+    <h1>Ayush Puri</h1>
+    <p>B.Tech CSE (AI/ML) Student</p>
+    <nav>
+      <a href="#about">About Me</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p id="aboutText">Loading...</p>
+  </section>
+  <section id="education">
+    <h2>Education</h2>
+    <ul id="educationList"></ul>
+  </section>
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul id="skillList"></ul>
+  </section>
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>GitHub: <a href="https://github.com/puriayush54">github.com/puriayush54</a></p>
+  </section>
+
+  <footer>ERP: RU-26-00418</footer>
+  <script src="script.js"></script>
+</body>
+</html>

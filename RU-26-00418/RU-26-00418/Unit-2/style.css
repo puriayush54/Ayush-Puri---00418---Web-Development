@@ -1,0 +1,11 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 30px 15px; font-family: Arial, sans-serif; background: #ADD8E6; }
+main { max-width: 460px; margin: auto; padding: 25px; background: #fff; border-radius: 10px; }
+h1 { margin-top: 0; text-align: center; }
+label { display: block; margin: 14px 0 5px; font-weight: bold; }
+input, select { width: 100%; padding: 9px; border: 1px solid #777; border-radius: 5px; }
+.check { font-weight: normal; }
+.check input { width: auto; margin-right: 6px; }
+.buttons { display: flex; gap: 10px; margin-top: 15px; }
+button { flex: 1; padding: 10px; background: #ADD8E6; border: 1px solid #333; border-radius: 5px; cursor: pointer; }
+#message { color: #176b2c; font-weight: bold; text-align: center; }
